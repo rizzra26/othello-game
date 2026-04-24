@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-stone-950 text-stone-100 font-mono antialiased;
+  }
+}
+
+@layer utilities {
+  .disc-black {
+    background: radial-gradient(circle at 35% 35%, #4a4a4a, #111111);
+    border: 1.5px solid #000;
+  }
+  .disc-white {
+    background: radial-gradient(circle at 35% 35%, #ffffff, #dedad2);
+    border: 1.5px solid #b0aba0;
+  }
+  .board-cell-valid:hover {
+    background-color: rgba(255,255,255,0.13);
+  }
+}
